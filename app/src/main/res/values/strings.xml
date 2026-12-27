@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">barber_shop</string>
+    <string name="login_phone_hint">Phone number</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login">Login</string>
+    <string name="create_client_account">Create a client account</string>
+    <string name="welcome_back">Welcome back.</string>
+    <string name="login_subtitle">A fresh look starts with a little planning.</string>
+    <string name="your_chair_is_waiting">YOUR CHAIR IS WAITING</string>
+    <string name="phone_prefix">+216</string>
+    <string name="phone_icon">Phone number</string>
+    <string name="password_icon">Password</string>
+    <string name="show_password">Show password</string>
+</resources>

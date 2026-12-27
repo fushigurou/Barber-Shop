@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- A vector keeps the arrow sharp on every screen density. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5,11L16.17,11L11.29,6.12L12.71,4.71L20,12L12.71,19.29L11.29,17.88L16.17,13L5,13Z" />
+</vector>

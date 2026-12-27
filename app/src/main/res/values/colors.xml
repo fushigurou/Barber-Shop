@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="navy">#1B2A43</color>
+    <color name="gold">#D5AD35</color>
+    <color name="cream">#F7F5F0</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="text_primary">#17263D</color>
+    <color name="text_secondary">#8993A2</color>
+    <color name="banner_subtitle">#C6D0E0</color>
+
+    <color name="filter_border">#DDDED9</color>
+    <color name="profile_border">#FFFFFF</color>
+
+    <color name="bb_navy">#1B2A43</color>
+    <color name="bb_stroke">#DDDED9</color>
+    <color name="bb_background">#F7F5F0</color>
+    <color name="bb_gold">#D5AD35</color>
+    <color name="bb_text">#17263D</color>
+    <color name="bb_muted">#8993A2</color>
+
+</resources>

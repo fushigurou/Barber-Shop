@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="126dp"
+    android:viewportWidth="28"
+    android:viewportHeight="126">
+    <!-- Gold caps with diagonal red and blue stripes match the Figma barber-pole decoration. -->
+    <path android:fillColor="#FFC9A227" android:pathData="M2,0h24v10H2zM2,116h24v10H2z" />
+    <path android:fillColor="#FFFAF7ED" android:pathData="M3,10h22v106H3z" />
+    <path android:fillColor="#FFD96059" android:pathData="M3,19l10,-9h10L3,30zM3,55l22,-20v11L3,66zM3,91l22,-20v11L3,102z" />
+    <path android:fillColor="#FF425A7D" android:pathData="M3,37l22,-20v11L3,48zM3,73l22,-20v11L3,84zM3,109l22,-20v11L3,120z" />
+    <path android:fillAlpha="0.55" android:fillColor="#FFFFFFFF" android:pathData="M3,10h1v106H3z" />
+</vector>
