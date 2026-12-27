@@ -26,7 +26,7 @@ It is written in **Java**, with **XML** layouts, and uses a **PHP** REST-style b
 
 ## Technology Stack
 
-- **Android:** Java, XML (Material Design 3), Volley
+- **Android:** Java, XML (Material Design 3)
 - **Backend:** PHP
 - **Database:** MySQL
 
